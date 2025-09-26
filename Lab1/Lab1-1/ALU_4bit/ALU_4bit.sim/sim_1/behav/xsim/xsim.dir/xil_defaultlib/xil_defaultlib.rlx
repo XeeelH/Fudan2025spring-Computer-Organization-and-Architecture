@@ -1,0 +1,8 @@
+0.6
+2019.2
+Nov  6 2019
+21:57:16
+D:/Desktop/CA_Lab/Lab1/Lab1-1/ALU_4bit/ALU_4bit.sim/sim_1/behav/xsim/glbl.v,1573089660,verilog,,,,glbl,,,,,,,,
+D:/Desktop/CA_Lab/Lab1/Lab1-1/ALU_4bit/ALU_4bit.srcs/sim_1/new/test_add_sub.v,1739946817,verilog,,,,test_add_sub,,,,,,,,
+D:/Desktop/CA_Lab/Lab1/Lab1-1/ALU_4bit/ALU_4bit.srcs/sources_1/new/add_sub_4bit.v,1739946558,verilog,,D:/Desktop/CA_Lab/Lab1/Lab1-1/ALU_4bit/ALU_4bit.srcs/sources_1/new/adder_1bit.v,,add_sub_4bit,,,,,,,,
+D:/Desktop/CA_Lab/Lab1/Lab1-1/ALU_4bit/ALU_4bit.srcs/sources_1/new/adder_1bit.v,1739848616,verilog,,D:/Desktop/CA_Lab/Lab1/Lab1-1/ALU_4bit/ALU_4bit.srcs/sim_1/new/test_add_sub.v,,adder_1bit,,,,,,,,

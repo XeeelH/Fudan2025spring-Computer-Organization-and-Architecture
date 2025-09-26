@@ -1,0 +1,25 @@
+0.6
+2019.2
+Nov  6 2019
+21:57:16
+D:/Desktop/CA_Lab/Lab3/Lab3-2/Lab-3-2-2/Lab-3-2-2.srcs/sources_1/new/adder.v,1746359693,verilog,,D:/Desktop/CA_Lab/Lab3/Lab3-2/Lab-3-2-2/Lab-3-2-2.srcs/sources_1/new/alu.v,,adder,,,,,,,,
+D:/Desktop/CA_Lab/Lab3/Lab3-2/Lab-3-2-2/Lab-3-2-2.srcs/sources_1/new/alu.v,1748790350,verilog,,D:/Desktop/CA_Lab/Lab3/Lab3-2/Lab-3-2-2/Lab-3-2-2.srcs/sources_1/new/aludec.v,,alu,,,,,,,,
+D:/Desktop/CA_Lab/Lab3/Lab3-2/Lab-3-2-2/Lab-3-2-2.srcs/sources_1/new/aludec.v,1748608521,verilog,,D:/Desktop/CA_Lab/Lab3/Lab3-2/Lab-3-2-2/Lab-3-2-2.srcs/sources_1/new/controller.v,,aludec,,,,,,,,
+D:/Desktop/CA_Lab/Lab3/Lab3-2/Lab-3-2-2/Lab-3-2-2.srcs/sources_1/new/controller.v,1748763466,verilog,,D:/Desktop/CA_Lab/Lab3/Lab3-2/Lab-3-2-2/Lab-3-2-2.srcs/sources_1/new/datapath.v,,controller,,,,,,,,
+D:/Desktop/CA_Lab/Lab3/Lab3-2/Lab-3-2-2/Lab-3-2-2.srcs/sources_1/new/datapath.v,1748811274,verilog,,D:/Desktop/CA_Lab/Lab4/Lab4-1/Lab4-1/Lab4-1.srcs/sources_1/new/flopr.v,,datapath,,,,,,,,
+D:/Desktop/CA_Lab/Lab3/Lab3-2/Lab-3-2-2/Lab-3-2-2.srcs/sources_1/new/mips.v,1748784899,verilog,,D:/Desktop/CA_Lab/Lab3/Lab3-2/Lab-3-2-2/Lab-3-2-2.srcs/sources_1/new/mux2.v,,mips,,,,,,,,
+D:/Desktop/CA_Lab/Lab3/Lab3-2/Lab-3-2-2/Lab-3-2-2.srcs/sources_1/new/mux2.v,1746373791,verilog,,D:/Desktop/CA_Lab/Lab4/Lab4-1/Lab4-1/Lab4-1.srcs/sources_1/new/mux4.v,,mux2,,,,,,,,
+D:/Desktop/CA_Lab/Lab3/Lab3-2/Lab-3-2-2/Lab-3-2-2.srcs/sources_1/new/regfile.v,1746618323,verilog,,D:/Desktop/CA_Lab/Lab3/Lab3-2/Lab-3-2-2/Lab-3-2-2.srcs/sources_1/new/signext.v,,regfile,,,,,,,,
+D:/Desktop/CA_Lab/Lab3/Lab3-2/Lab-3-2-2/Lab-3-2-2.srcs/sources_1/new/signext.v,1746373828,verilog,,D:/Desktop/CA_Lab/Lab3/Lab3-2/Lab-3-2-2/Lab-3-2-2.srcs/sources_1/new/sl2.v,,signext,,,,,,,,
+D:/Desktop/CA_Lab/Lab3/Lab3-2/Lab-3-2-2/Lab-3-2-2.srcs/sources_1/new/sl2.v,1746373847,verilog,,D:/Desktop/CA_Lab/Lab3/Lab3-2/Lab-3-2-2/Lab-3-2-2.srcs/sources_1/new/top.v,,sl2,,,,,,,,
+D:/Desktop/CA_Lab/Lab3/Lab3-2/Lab-3-2-2/Lab-3-2-2.srcs/sources_1/new/top.v,1748771078,verilog,,D:/Desktop/CA_Lab/Lab3/Lab3-2/Lab-3-2-2/Lab-3-2-2.srcs/sources_1/new/zeroext.v,,top,,,,,,,,
+D:/Desktop/CA_Lab/Lab3/Lab3-2/Lab-3-2-2/Lab-3-2-2.srcs/sources_1/new/zeroext.v,1746638193,verilog,,D:/Desktop/CA_Lab/Lab4/Lab4-1/testbench.v,,zeroext,,,,,,,,
+D:/Desktop/CA_Lab/Lab4/Lab4-1/Lab4-1/Lab4-1.sim/sim_1/behav/xsim/glbl.v,1573089660,verilog,,,,glbl,,,,,,,,
+,,,,D:/Desktop/CA_Lab/Lab3/Lab3-2/Lab-3-2-2/Lab-3-2-2.srcs/sources_1/new/mips.v,,maindec,,,,,,,,
+D:/Desktop/CA_Lab/Lab4/Lab4-1/Lab4-1/Lab4-1.srcs/sources_1/ip/data_mem/sim/data_mem.v,1748612529,verilog,,D:/Desktop/CA_Lab/Lab4/Lab4-1/Lab4-1/Lab4-1.srcs/sources_1/ip/inst_mem/sim/inst_mem.v,,data_mem,,,,,,,,
+D:/Desktop/CA_Lab/Lab4/Lab4-1/Lab4-1/Lab4-1.srcs/sources_1/ip/inst_mem/sim/inst_mem.v,1748772535,verilog,,D:/Desktop/CA_Lab/Lab3/Lab3-2/Lab-3-2-2/Lab-3-2-2.srcs/sources_1/new/alu.v,,inst_mem,,,,,,,,
+D:/Desktop/CA_Lab/Lab4/Lab4-1/Lab4-1/Lab4-1.srcs/sources_1/new/flopr.v,1748674223,verilog,,D:/Desktop/CA_Lab/Lab4/Lab4-1/Lab4-1/Lab4-1.srcs/sources_1/new/flopr2.v,,flopr,,,,,,,,
+D:/Desktop/CA_Lab/Lab4/Lab4-1/Lab4-1/Lab4-1.srcs/sources_1/new/flopr2.v,1748614222,verilog,,D:/Desktop/CA_Lab/Lab4/Lab4-1/Lab4-1/Lab4-1.srcs/sources_1/new/floprE.v,,flopr2,,,,,,,,
+D:/Desktop/CA_Lab/Lab4/Lab4-1/Lab4-1/Lab4-1.srcs/sources_1/new/floprE.v,1748674195,verilog,,D:/Desktop/CA_Lab/Lab4/Lab4-1/Lab4-1/Lab4-1.srcs/sources_1/imports/new/maindec.v,,floprE,,,,,,,,
+D:/Desktop/CA_Lab/Lab4/Lab4-1/Lab4-1/Lab4-1.srcs/sources_1/new/mux4.v,1748611190,verilog,,D:/Desktop/CA_Lab/Lab3/Lab3-2/Lab-3-2-2/Lab-3-2-2.srcs/sources_1/new/regfile.v,,mux4,,,,,,,,
+D:/Desktop/CA_Lab/Lab4/Lab4-1/testbench.v,1748678983,verilog,,,,testbench,,,,,,,,

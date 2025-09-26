@@ -1,0 +1,5 @@
+Vivado Simulator 2019.2
+Time resolution is 1 ps
+开始 ALU 测试...
+测试完成！
+$stop called at time : 110 ns : File "D:/Desktop/CA_Lab/Lab1/Lab1-4/ALU/ALU.srcs/sim_1/new/test.v" Line 87

@@ -1,0 +1,6 @@
+Vivado Simulator 2019.2
+Time resolution is 1 ps
+Simulation failed
+$stop called at time : 1370 ns : File "D:/Desktop/CA_Lab/Lab4/Lab4-1/testbench.v" Line 42
+Simulation succeeded
+$stop called at time : 1610 ns : File "D:/Desktop/CA_Lab/Lab4/Lab4-1/testbench.v" Line 38

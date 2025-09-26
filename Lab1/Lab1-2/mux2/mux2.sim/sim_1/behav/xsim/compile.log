@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Desktop/CA_Lab/Lab1/Lab1-2/mux2/mux2.srcs/sources_1/new/mux.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mux
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Desktop/CA_Lab/Lab1/Lab1-2/mux2/mux2.srcs/sim_1/new/mux_test.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mux_test

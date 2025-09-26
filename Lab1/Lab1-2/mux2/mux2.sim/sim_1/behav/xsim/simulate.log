@@ -1,0 +1,4 @@
+Vivado Simulator 2019.2
+Time resolution is 1 ps
+a = 10, b =01, sign = 1 时选择 10
+a = 10, b =01, sign = 0 时选择 xx
